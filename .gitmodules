@@ -1,0 +1,3 @@
+[submodule "NISDE_project"]
+	path = NISDE_project
+	url = git@github.com:mathildegallego/NISDE_project.git
